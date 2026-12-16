@@ -5,7 +5,6 @@ def search_array(arr, element):
     return "Элемент не найден"
 
 def sort_array(arr):
-    arr = arr.copy()
     for i in range(len(arr)):
         for j in range(len(arr) - 1 - i):
             if arr[j] > arr[j + 1]:
